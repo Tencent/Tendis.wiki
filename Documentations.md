@@ -1,0 +1,1 @@
+Checkout [tendis.cn](http://tendis.cn) for design, implementation and operation details
